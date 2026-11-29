@@ -1,0 +1,37 @@
+QUIZ MILHÃO — protótipo web instalável
+
+Como usar
+1. Na tela inicial, toque em “INICIAR” para abrir as escolhas da jornada. Selecione abrangência, estado/país/continente quando solicitado, tema e ritmo. Cada nova jornada limpa as escolhas anteriores para você montar outra rodada.
+2. Extraia o ZIP.
+3. Para abrir rapidamente, toque/clique em index.html.
+4. Para instalar no celular e habilitar o modo offline, publique os arquivos em uma hospedagem HTTPS (por exemplo, GitHub Pages) e use “Adicionar à tela inicial” no navegador.
+
+O que inclui
+- Perguntas estaduais para os 26 estados brasileiros e o Distrito Federal, com questões regionais de Mato Grosso.
+- Filtros geográficos para estado do Brasil, país, continente e Mundo. A abrangência e o tema não vêm pré-selecionados: a pessoa escolhe a cada jornada. “Todos os temas” é uma opção explícita. O catálogo inicial de países mostra apenas opções com perguntas cadastradas; países fora do Brasil não têm filtro por estado.
+- Rodadas temáticas de Matemática, Química, Física, Biologia, História, Geografia, Informática, Língua Portuguesa, Raciocínio Lógico, Direito Constitucional, Direito Administrativo, Ética no Serviço Público, Administração Pública, Cidadania e Brasil, Administração Financeira e Orçamentária, Arquivologia, Direitos Humanos, Segurança da Informação e Estatística Básica.
+- Moedas virtuais por acerto, três ajudas por partida e carteirinha demonstrativa.
+- Favoritos por pergunta e uma área “Minha comunidade” no perfil para publicar comentários ligados às perguntas, acrescentar respostas, editar ou excluir os próprios textos.
+- Rankings demonstrativos pelo estado configurado, Brasil e mundo, com placares separados por tema.
+- Perfil local com seleção de estado para o ranking estadual (26 estados e Distrito Federal).
+- Saldo, nome, melhor pontuação por tema/abrangência e estatísticas persistidos no navegador.
+- Favoritos e publicações locais persistidos no navegador. A comunidade pública compartilhada exige servidor e autenticação e ainda não está conectada.
+- PWA com cache offline após a primeira visita.
+
+Pontuação sugerida
+- 100 pontos por resposta certa.
+- +50 pontos para respostas da segunda metade da rodada.
+- Bônus de sequência: +5 por acerto seguido, até +25 por resposta. Pular zera a sequência.
+- Vale somente o melhor resultado de uma partida clássica por jogador, tema e abrangência. O modo Leve não entra no ranking.
+- Moedas são recompensas separadas e não entram no placar.
+- O ranking estadual acompanha o estado selecionado na carteirinha; os outros placares são Brasil e mundo.
+
+Antes de abrir um ranking público real, conecte autenticação e um servidor que valide as partidas. No lançamento, use temporadas semanais, limite de partidas ranqueadas consideradas e perguntas não repetidas por temporada para reduzir trapaças e tentativas repetidas. Os nomes e placares apresentados neste pacote são fictícios; o placar verdadeiro compartilhado ainda não está conectado.
+
+O saldo é apenas recreativo: não tem valor em dinheiro. Os dados ficam neste navegador/aparelho; limpar os dados do navegador pode apagá-los. O protótipo não usa conta, servidor, compras ou prêmios reais. O banco de perguntas é inicial e pode ser ampliado com novos pacotes.
+
+Referências usadas para o conteúdo-base
+- IBGE Educa e quadro geográfico do IBGE: divisão territorial brasileira e capitais estaduais.
+- Constituição Federal no portal Planalto: princípios da Administração Pública e organização do Estado.
+- Leis e atos no portal Planalto/Presidência: Lei 8.112/1990, Lei 9.784/1999, Lei 12.527/2011 e Decreto 1.171/1994.
+- ONU, padrão M49: agrupamento geográfico de países e regiões.
